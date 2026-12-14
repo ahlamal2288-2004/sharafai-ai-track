@@ -8,15 +8,21 @@
         ],
         "additionalFields": {}
       },
-      "id": "1a2b3c4d-0001-4000-8000-000000000001",
+      "id": "bc7bfaff-bc80-45a5-bdcd-6fad4caa43c4",
       "name": "Telegram Trigger",
       "type": "n8n-nodes-base.telegramTrigger",
       "typeVersion": 1.1,
       "position": [
-        240,
-        300
+        0,
+        0
       ],
-      "webhookId": "python-basics-telegram-trigger"
+      "webhookId": "897ffeca-e978-4133-9fff-e8a8631cd3b8",
+      "credentials": {
+        "telegramApi": {
+          "id": "TJJlulcrFopDuxSo",
+          "name": "Telegram account 2"
+        }
+      }
     },
     {
       "parameters": {
@@ -39,14 +45,21 @@
         },
         "options": {}
       },
-      "id": "1a2b3c4d-0002-4000-8000-000000000002",
+      "id": "74a87ecd-d768-4244-8711-52bae4f1acff",
       "name": "OpenAI",
       "type": "@n8n/n8n-nodes-langchain.openAi",
       "typeVersion": 1.8,
       "position": [
-        520,
-        300
-      ]
+        288,
+        0
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": null,
+          "name": "",
+          "__aiGatewayManaged": true
+        }
+      }
     },
     {
       "parameters": {
@@ -54,14 +67,21 @@
         "text": "={{ $json.message.content }}",
         "additionalFields": {}
       },
-      "id": "1a2b3c4d-0003-4000-8000-000000000003",
+      "id": "4f36a391-ee91-4417-ab08-163a17a30f97",
       "name": "Telegram Send Message",
       "type": "n8n-nodes-base.telegram",
       "typeVersion": 1.2,
       "position": [
-        800,
-        300
-      ]
+        560,
+        0
+      ],
+      "webhookId": "597e522f-be24-40a1-8c06-aa5dd7dccc97",
+      "credentials": {
+        "telegramApi": {
+          "id": "TJJlulcrFopDuxSo",
+          "name": "Telegram account 2"
+        }
+      }
     }
   ],
   "pinData": {},
@@ -89,13 +109,17 @@
       ]
     }
   },
-  "active": false,
+  "active": true,
   "settings": {
-    "executionOrder": "v1"
+    "executionOrder": "v1",
+    "binaryMode": "separate"
   },
-  "versionId": "1",
+  "versionId": "82b04065-386f-4956-975c-bbace2c7a68b",
   "meta": {
-    "templateCredsSetupCompleted": false
+    "templateCredsSetupCompleted": true,
+    "instanceId": "72889efd4a127eee140736b74f7ebb2354f54d3cb5c8d9e003e9a319eba9ac16"
   },
+  "nodeGroups": [],
+  "id": "GHbToWcmdw9MS3ZQ",
   "tags": []
 }
